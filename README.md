@@ -106,7 +106,7 @@ Each product's share of revenue, units and gross profit is weighted 50%, 30% and
 | Revenue Growth % | `DIVIDE([Total Revenue Amount] - [Revenue Prior Year], [Revenue Prior Year])` |
 | Product Performance Index | `([Revenue Share] * 0.5 + [Units Share] * 0.3 + [Profit Share] * 0.2) * 100` |
 
-Total Orders counts rows and not distinct order numbers, because new rows can reuse old order numbers. The prior-year, share and Pareto formulas are in [dax/measures.md](dax/measures.md).
+Total Orders counts rows and not distinct order numbers, because new rows can reuse old order numbers.
 
 ## A problem I solved
 
